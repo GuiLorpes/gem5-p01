@@ -74,6 +74,10 @@ void m5_work_end(uint64_t workid, uint64_t threadid);
  * same central mapping; ensure any changes remain consistent.
  */
 void m5_hypercall(uint64_t hypercall_id);
+
+/* Função do Projeto 01 */
+void m5_task_event(uint64_t tipo, uint64_t arg);
+
 /*
  * Send a very generic poke to the workload so it can do something. It's up to
  * the workload to know what information to look for to interpret an event,
